@@ -18,22 +18,6 @@
       }
     },
     {
-      "id": "wings-of-fantasy",
-      "version": "0.5.1",
-      "executable": "WingsOfFantasy.exe",
-      "minimumLauncherVersion": "0.7.4",
-      "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/wings-0.5.1/wings-of-fantasy-0.5.1.zip.files.json",
-        "size": 3140588,
-        "sha256": "35e1b8cc01c78a5cf9a9c859c988ad2ee9cfb979a907be1bbf07bbd589b6cb8a"
-      },
-      "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/wings-0.5.1/wings-of-fantasy-0.5.1.zip",
-        "size": 1068930858,
-        "sha256": "8ff86fb2a46a13627dee974fc1236d5f4907453e5996c2f2fd35ad3db08f8d1e"
-      }
-    },
-    {
       "id": "supermarket-simulator",
       "version": "0.1.2",
       "executable": "SupermarketSimulator.exe",
@@ -63,6 +47,22 @@
         "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.10.39/pixels-are-coming-1.10.39.zip",
         "size": 168829040,
         "sha256": "069681f1cd955a6ef31c66748de83d6eb14ab73630c020bf6f6853301b1b95f2"
+      }
+    },
+    {
+      "id": "wings-of-fantasy",
+      "version": "0.6.0",
+      "executable": "WingsOfFantasy.exe",
+      "minimumLauncherVersion": "0.7.4",
+      "fileIndex": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/wings-0.6.0/wings-of-fantasy-0.6.0.zip.files.json",
+        "size": 3340663,
+        "sha256": "c9bf9c96489b7a7371eeb96c7c56cd2d398abb1bd755e4d51ddf892d2923ae6d"
+      },
+      "download": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/wings-0.6.0/wings-of-fantasy-0.6.0.zip",
+        "size": 1144799026,
+        "sha256": "1ef742a4c617268a63766aca7933cbb83a6aea383df30c95ca5b73b29f602c4d"
       }
     }
   ]
