@@ -19,18 +19,18 @@
     },
     {
       "id": "supermarket-simulator",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "executable": "SupermarketSimulator.exe",
       "minimumLauncherVersion": "0.5.3",
       "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.1.2/supermarket-simulator-0.1.2.zip.files.json",
-        "size": 29840,
-        "sha256": "08e162a7582821f3f50cb9ba2556c6dbcfe5605b900b5018c89596f67566cd09"
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.2.0/supermarket-simulator-0.2.0.zip.files.json",
+        "size": 581415,
+        "sha256": "a89c81ab28c9e775d84ae16fe730a1847f588dc309350af49d22c7cfefcb690f"
       },
       "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.1.2/supermarket-simulator-0.1.2.zip",
-        "size": 106242734,
-        "sha256": "8927df3c4d7f30498f0edfec2dddf0c107e2f90eb9a882f4a99168affcb21a7e"
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.2.0/supermarket-simulator-0.2.0.zip",
+        "size": 108170797,
+        "sha256": "9587cdfac89696e5b462497e0e6e5575e2a6fda538fd58f51d6f25b6a6723b57"
       }
     },
     {
