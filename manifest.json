@@ -34,22 +34,6 @@
       }
     },
     {
-      "id": "pixels-are-coming",
-      "version": "1.10.57",
-      "executable": "PixelsAreComing.exe",
-      "minimumLauncherVersion": "0.2.0",
-      "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.10.57/pixels-are-coming-1.10.57.zip.files.json",
-        "size": 1064493,
-        "sha256": "40e0890517dad84865fca9b4dfcfb2988dad9afcd4b33dbe42bdb89914335760"
-      },
-      "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.10.57/pixels-are-coming-1.10.57.zip",
-        "size": 267601367,
-        "sha256": "0279992e421b8f18bf6e037f8ad58d449eded5ee2a6ab8acebdab9e9dbbd9c9b"
-      }
-    },
-    {
       "id": "wings-of-fantasy",
       "version": "0.6.0",
       "executable": "WingsOfFantasy.exe",
@@ -63,6 +47,22 @@
         "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/wings-0.6.0/wings-of-fantasy-0.6.0.zip",
         "size": 1144799026,
         "sha256": "1ef742a4c617268a63766aca7933cbb83a6aea383df30c95ca5b73b29f602c4d"
+      }
+    },
+    {
+      "id": "pixels-are-coming",
+      "version": "1.10.60",
+      "executable": "PixelsAreComing.exe",
+      "minimumLauncherVersion": "0.2.0",
+      "fileIndex": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.10.60/pixels-are-coming-1.10.60.zip.files.json",
+        "size": 1064291,
+        "sha256": "6af8007d60212bda98df0481f8caf47fe99e4104a9fef344ef12a7919289ad97"
+      },
+      "download": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.10.60/pixels-are-coming-1.10.60.zip",
+        "size": 267529299,
+        "sha256": "294e8f42748456d7c0c10a1ebab72d2daccfb7bf3014333d9d20e64944916b7d"
       }
     }
   ]
