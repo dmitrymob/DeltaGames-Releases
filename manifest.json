@@ -51,18 +51,18 @@
     },
     {
       "id": "pixels-are-coming",
-      "version": "1.10.69",
+      "version": "1.11.0",
       "executable": "PixelsAreComing.exe",
       "minimumLauncherVersion": "0.2.0",
       "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.10.69/pixels-are-coming-1.10.69.zip.files.json",
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.11.0/pixels-are-coming-1.11.0.zip.files.json",
         "size": 1064232,
-        "sha256": "3e232dbe906c7381c4e69fa4aad8ca1412518afc49345fd06f5b47c839038756"
+        "sha256": "7a4e7e03a18879dfeec3af210520077dbb886b52cc7458380a5565781a6657d6"
       },
       "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.10.69/pixels-are-coming-1.10.69.zip",
-        "size": 267618840,
-        "sha256": "1e057f43704eb4aa737eea8e7341b4191b646c3761de19cb8e45363590bd6e39"
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.11.0/pixels-are-coming-1.11.0.zip",
+        "size": 267624576,
+        "sha256": "34e6c0e2842cf62e0e560c4b1c19d908f38ac4c7f26267f71f58434ee6fdf7b9"
       }
     }
   ]
