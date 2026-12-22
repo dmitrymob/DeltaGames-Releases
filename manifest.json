@@ -18,22 +18,6 @@
       }
     },
     {
-      "id": "supermarket-simulator",
-      "version": "0.6.0",
-      "executable": "SupermarketSimulator.exe",
-      "minimumLauncherVersion": "0.5.3",
-      "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.6.0/supermarket-simulator-0.6.0.zip.files.json",
-        "size": 603686,
-        "sha256": "bf31c99121511c8e4a899f77844d059feb884be0b8dd1b402a8f23c938dbd2bd"
-      },
-      "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.6.0/supermarket-simulator-0.6.0.zip",
-        "size": 117569085,
-        "sha256": "4d89bad80194fcfaf0fa399b7a086ac428a402499e6c2f13e0bc367bb7c1b412"
-      }
-    },
-    {
       "id": "wings-of-fantasy",
       "version": "0.6.0",
       "executable": "WingsOfFantasy.exe",
@@ -63,6 +47,22 @@
         "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.11.2/pixels-are-coming-1.11.2.zip",
         "size": 268834919,
         "sha256": "19ab7fa06bb2f0e8324b4fc8cfd410d625a00e2897eeb549db2c09c7390ec94f"
+      }
+    },
+    {
+      "id": "supermarket-simulator",
+      "version": "0.7.0",
+      "executable": "SupermarketSimulator.exe",
+      "minimumLauncherVersion": "0.5.3",
+      "fileIndex": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.7.0/supermarket-simulator-0.7.0.zip.files.json",
+        "size": 614275,
+        "sha256": "a941531f337f64b8eb8fa45712ee4cda04a5d1a40de2e0645aed72b6c28120c9"
+      },
+      "download": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.7.0/supermarket-simulator-0.7.0.zip",
+        "size": 123640451,
+        "sha256": "237a592ee748d25a9197959f1f9b8c8ba8f1eab5e149125084510cbb6a583b86"
       }
     }
   ]
