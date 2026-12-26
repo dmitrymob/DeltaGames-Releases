@@ -69,18 +69,18 @@
   "programs": [
     {
       "id": "deltastat",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "executable": "DeltaStat.exe",
       "minimumLauncherVersion": "0.8.0",
       "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/deltastat-1.2.0/deltastat-1.2.0.zip.files.json",
-        "size": 381861,
-        "sha256": "66f7d2ae64857907898ac016e9fe15e8d1c941a51f9533cf9304226b2ae7bd2e"
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/deltastat-1.3.0/deltastat-1.3.0.zip.files.json",
+        "size": 381924,
+        "sha256": "eabd8f0001293f808d0e255ea326cbbf8ec25b01748822d9c3fef39cfc40eec4"
       },
       "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/deltastat-1.2.0/deltastat-1.2.0.zip",
-        "size": 64280277,
-        "sha256": "aea73c5cdbe71f87bb34b33bcdc01f05c7f6437564f4e625aa78805aa55f094d"
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/deltastat-1.3.0/deltastat-1.3.0.zip",
+        "size": 64434280,
+        "sha256": "5359fdfb296ece91dfdebda7710f1cb8f3da54c67575067b6349bb1df4d353f1"
       }
     }
   ]
