@@ -65,5 +65,23 @@
         "sha256": "b92d8bce6e8641ba17eb3cde40aaa82edc4250dc67d2c30d797a17bddf062fa2"
       }
     }
+  ],
+  "programs": [
+    {
+      "id": "deltastat",
+      "version": "1.1.0",
+      "executable": "DeltaStat.exe",
+      "minimumLauncherVersion": "0.8.0",
+      "fileIndex": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/deltastat-1.1.0/deltastat-1.1.0.zip.files.json",
+        "size": 381456,
+        "sha256": "4966b8b9ebb26af883ede9acd7d90b61f13e95b8d3ee4710b0b321c809c79ddc"
+      },
+      "download": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/deltastat-1.1.0/deltastat-1.1.0.zip",
+        "size": 64266494,
+        "sha256": "cbfac7a0e4c5b5cd6457f38a9176c87bf8877784055d8c66bbb71f0b63168b12"
+      }
+    }
   ]
 }
