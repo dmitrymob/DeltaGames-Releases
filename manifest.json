@@ -34,22 +34,6 @@
       }
     },
     {
-      "id": "pixels-are-coming",
-      "version": "1.11.3",
-      "executable": "PixelsAreComing.exe",
-      "minimumLauncherVersion": "0.2.0",
-      "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.11.3/pixels-are-coming-1.11.3.zip.files.json",
-        "size": 1349962,
-        "sha256": "aa656188e31d3323b0d3100d0b6b2b41bafb240e1fb62ac228b5cad935423616"
-      },
-      "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.11.3/pixels-are-coming-1.11.3.zip",
-        "size": 331708455,
-        "sha256": "bdd3b0d6bd39eda7f5e315ce49d35386ce21f8f61d24c9ba88d73f1550105e8a"
-      }
-    },
-    {
       "id": "supermarket-simulator",
       "version": "0.9.0",
       "executable": "SupermarketSimulator.exe",
@@ -63,6 +47,22 @@
         "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.9.0/supermarket-simulator-0.9.0.zip",
         "size": 123671123,
         "sha256": "b92d8bce6e8641ba17eb3cde40aaa82edc4250dc67d2c30d797a17bddf062fa2"
+      }
+    },
+    {
+      "id": "pixels-are-coming",
+      "version": "1.11.4",
+      "executable": "PixelsAreComing.exe",
+      "minimumLauncherVersion": "0.2.0",
+      "fileIndex": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.11.4/pixels-are-coming-1.11.4.zip.files.json",
+        "size": 1338389,
+        "sha256": "b687ae7901984324a9acec3fc3264a4eb31d947b6178f07481dba232884c4aa0"
+      },
+      "download": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.11.4/pixels-are-coming-1.11.4.zip",
+        "size": 331792556,
+        "sha256": "2a18b9d59ad7be7a4981f4949e77ef177e6fd4d8ec71afe467730709ec6800ed"
       }
     }
   ],
