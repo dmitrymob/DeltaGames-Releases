@@ -2,22 +2,6 @@
   "schemaVersion": 1,
   "games": [
     {
-      "id": "delta-soul-survival",
-      "version": "0.2.1",
-      "executable": "Delta Soul Survival.exe",
-      "minimumLauncherVersion": "0.2.0",
-      "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/dss-0.2.1/delta-soul-survival-0.2.1.zip",
-        "size": 812126456,
-        "sha256": "533ff5d1d756704a313495f7bb548c2386bdbc1cca99e3563946c4f6b2a07d83"
-      },
-      "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/dss-0.2.1/delta-soul-survival-0.2.1.zip.files.json",
-        "size": 61646,
-        "sha256": "6c714c69d278d2f2a5bfe703539332c20a030cc8ab08e716d66d51256003b63f"
-      }
-    },
-    {
       "id": "wings-of-fantasy",
       "version": "0.6.0",
       "executable": "WingsOfFantasy.exe",
@@ -63,6 +47,22 @@
         "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.11.4/pixels-are-coming-1.11.4.zip",
         "size": 331792556,
         "sha256": "2a18b9d59ad7be7a4981f4949e77ef177e6fd4d8ec71afe467730709ec6800ed"
+      }
+    },
+    {
+      "id": "delta-soul-survival",
+      "version": "0.3.0",
+      "executable": "Delta Soul Survival.exe",
+      "minimumLauncherVersion": "0.2.0",
+      "fileIndex": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/dss-0.3.0/delta-soul-survival-0.3.0.zip.files.json",
+        "size": 3610380,
+        "sha256": "fd563cd17686ea4bad6d814fde235084080ab978a3336cea989b0e6efe04dc34"
+      },
+      "download": {
+        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/dss-0.3.0/delta-soul-survival-0.3.0.zip",
+        "size": 823594705,
+        "sha256": "b3c08e0656ba32c27c9b854da83cbb17f286cdb7852c790a705976be9abd2f4c"
       }
     }
   ],
