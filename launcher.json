@@ -1,8 +1,8 @@
 {
   "download": {
-    "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/launcher-0.8.5/DeltaHubSetup.exe",
-    "size": 73222623,
-    "sha256": "1e908fb1fbfd892c66cf36d7c56f7e076521d10cc8e8b1011ec9485593536151"
+    "size": 73223108,
+    "sha256": "42687f1a5a78b367ff58d6d20bcb85e7c1e6cd2ee815a7524175139f8a2bd8ee",
+    "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/launcher-0.8.6/DeltaHubSetup.exe"
   },
-  "version": "0.8.5"
+  "version": "0.8.6"
 }
