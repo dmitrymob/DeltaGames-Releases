@@ -2,54 +2,6 @@
   "schemaVersion": 1,
   "games": [
     {
-      "id": "pixels-are-coming",
-      "version": "1.11.4",
-      "executable": "PixelsAreComing.exe",
-      "minimumLauncherVersion": "0.2.0",
-      "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.11.4/pixels-are-coming-1.11.4.zip.files.json",
-        "size": 1338389,
-        "sha256": "b687ae7901984324a9acec3fc3264a4eb31d947b6178f07481dba232884c4aa0"
-      },
-      "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/pixels-1.11.4/pixels-are-coming-1.11.4.zip",
-        "size": 331792556,
-        "sha256": "2a18b9d59ad7be7a4981f4949e77ef177e6fd4d8ec71afe467730709ec6800ed"
-      }
-    },
-    {
-      "id": "delta-soul-survival",
-      "version": "0.3.0",
-      "executable": "Delta Soul Survival.exe",
-      "minimumLauncherVersion": "0.2.0",
-      "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/dss-0.3.0/delta-soul-survival-0.3.0.zip.files.json",
-        "size": 3610380,
-        "sha256": "fd563cd17686ea4bad6d814fde235084080ab978a3336cea989b0e6efe04dc34"
-      },
-      "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/dss-0.3.0/delta-soul-survival-0.3.0.zip",
-        "size": 823594705,
-        "sha256": "b3c08e0656ba32c27c9b854da83cbb17f286cdb7852c790a705976be9abd2f4c"
-      }
-    },
-    {
-      "id": "supermarket-simulator",
-      "version": "0.9.1",
-      "executable": "DeltaMarketSimulator.exe",
-      "minimumLauncherVersion": "0.5.3",
-      "fileIndex": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.9.1/supermarket-simulator-0.9.1.zip.files.json",
-        "size": 615304,
-        "sha256": "d1bacadf9f050a20be16745a7290e639afdb1f7c44c9858e07838433b619f0b1"
-      },
-      "download": {
-        "url": "https://github.com/dmitrymob/DeltaGames-Releases/releases/download/supermarket-0.9.1/supermarket-simulator-0.9.1.zip",
-        "size": 123721505,
-        "sha256": "0e11e7e1633e6b796b8060927008364804d0e361feed3c595aafd5d6dbfbb9a2"
-      }
-    },
-    {
       "id": "wings-of-fantasy",
       "version": "0.6.1",
       "executable": "WingsOfFantasy.exe",
